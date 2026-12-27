@@ -4,7 +4,7 @@
 
 ## 下载安装
 
-在 [正式版本](https://github.com/CricketChief/BingoSplat-Releases/releases) 中选择适合电脑的安装包。若尚未列出版本，请等待首次发布。
+在 [最新正式版](https://github.com/CricketChief/BingoSplat-Releases/releases/latest) 中选择适合电脑的安装包。
 
 | 系统 | 安装包 |
 | --- | --- |
@@ -16,3 +16,5 @@
 ## 版本信息
 
 本仓库用于分发 BingoSplat 安装包、发布说明和 [更新清单](latest.json)。清单按平台列出包含匹配安装包的最新正式版本。预发布版本不会触发正式版更新提醒。
+
+完整署名和许可条款见安装包随附的 NOTICE、LICENSE 和第三方许可文件。
