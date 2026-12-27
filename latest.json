@@ -13,7 +13,7 @@
           "macOS 15 及以上（M1 或更新机型）请下载 DMG，打开后将 BingoSplat 拖入“应用程序”。Mac 版处于 Alpha 阶段，不支持 Intel Mac。",
           "Windows 11 x64 请下载 EXE，运行安装程序并按提示授予管理员权限。建议使用独立显卡。",
           "两个安装包均未使用开发者证书签名，Mac 版尚未经过 Apple 公证。系统可能显示安全提示。请选择下方的 DMG 或 EXE，GitHub 自动生成的 Source code 压缩包只包含发布仓库文件。",
-          "BingoSplat 基于 [OOOSplat](https://github.com/ooolabdev/ooosplat) 开发。示例空间 [Residence | A Place That Never Existed](https://superspl.at/scene/79758e9e) 由 Gezin Studio 创作，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 转换并制作预览。完整来源和许可见应用随附的 NOTICE 和第三方许可文件。"
+          "完整署名和许可条款见安装包随附的 NOTICE、LICENSE 和第三方许可文件。"
         ],
         "en": []
       },
@@ -33,7 +33,7 @@
           "macOS 15 及以上（M1 或更新机型）请下载 DMG，打开后将 BingoSplat 拖入“应用程序”。Mac 版处于 Alpha 阶段，不支持 Intel Mac。",
           "Windows 11 x64 请下载 EXE，运行安装程序并按提示授予管理员权限。建议使用独立显卡。",
           "两个安装包均未使用开发者证书签名，Mac 版尚未经过 Apple 公证。系统可能显示安全提示。请选择下方的 DMG 或 EXE，GitHub 自动生成的 Source code 压缩包只包含发布仓库文件。",
-          "BingoSplat 基于 [OOOSplat](https://github.com/ooolabdev/ooosplat) 开发。示例空间 [Residence | A Place That Never Existed](https://superspl.at/scene/79758e9e) 由 Gezin Studio 创作，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 转换并制作预览。完整来源和许可见应用随附的 NOTICE 和第三方许可文件。"
+          "完整署名和许可条款见安装包随附的 NOTICE、LICENSE 和第三方许可文件。"
         ],
         "en": []
       },
