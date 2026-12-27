@@ -1,4 +1,45 @@
 {
   "schemaVersion": 1,
-  "releases": {}
+  "releases": {
+    "macos-aarch64": {
+      "version": "0.1.0",
+      "publishedAt": "2026-12-27T14:14:31Z",
+      "notes": {
+        "zh-CN": [
+          "BingoSplat 0.1.0 首次公开发布。",
+          "用一段视频或一组照片，在本机生成可以自由探索的三维空间。",
+          "打开内置示例即可体验漫游。创建自己的空间后，可调整高斯模型、制作相机动画并导出。",
+          "项目、模型和日志保存在本机。应用不上传使用统计或错误报告。",
+          "macOS 15 及以上（M1 或更新机型）请下载 DMG，打开后将 BingoSplat 拖入“应用程序”。Mac 版处于 Alpha 阶段，不支持 Intel Mac。",
+          "Windows 11 x64 请下载 EXE，运行安装程序并按提示授予管理员权限。建议使用独立显卡。",
+          "两个安装包均未使用开发者证书签名，Mac 版尚未经过 Apple 公证。系统可能显示安全提示。请选择下方的 DMG 或 EXE，GitHub 自动生成的 Source code 压缩包只包含发布仓库文件。",
+          "BingoSplat 基于 [OOOSplat](https://github.com/ooolabdev/ooosplat) 开发。示例空间 [Residence | A Place That Never Existed](https://superspl.at/scene/79758e9e) 由 Gezin Studio 创作，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 转换并制作预览。完整来源和许可见应用随附的 NOTICE 和第三方许可文件。"
+        ],
+        "en": []
+      },
+      "downloads": {
+        "github": "https://github.com/CricketChief/BingoSplat-Releases/releases/tag/0.1.0"
+      }
+    },
+    "windows-x86_64": {
+      "version": "0.1.0",
+      "publishedAt": "2026-12-27T14:14:31Z",
+      "notes": {
+        "zh-CN": [
+          "BingoSplat 0.1.0 首次公开发布。",
+          "用一段视频或一组照片，在本机生成可以自由探索的三维空间。",
+          "打开内置示例即可体验漫游。创建自己的空间后，可调整高斯模型、制作相机动画并导出。",
+          "项目、模型和日志保存在本机。应用不上传使用统计或错误报告。",
+          "macOS 15 及以上（M1 或更新机型）请下载 DMG，打开后将 BingoSplat 拖入“应用程序”。Mac 版处于 Alpha 阶段，不支持 Intel Mac。",
+          "Windows 11 x64 请下载 EXE，运行安装程序并按提示授予管理员权限。建议使用独立显卡。",
+          "两个安装包均未使用开发者证书签名，Mac 版尚未经过 Apple 公证。系统可能显示安全提示。请选择下方的 DMG 或 EXE，GitHub 自动生成的 Source code 压缩包只包含发布仓库文件。",
+          "BingoSplat 基于 [OOOSplat](https://github.com/ooolabdev/ooosplat) 开发。示例空间 [Residence | A Place That Never Existed](https://superspl.at/scene/79758e9e) 由 Gezin Studio 创作，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 转换并制作预览。完整来源和许可见应用随附的 NOTICE 和第三方许可文件。"
+        ],
+        "en": []
+      },
+      "downloads": {
+        "github": "https://github.com/CricketChief/BingoSplat-Releases/releases/tag/0.1.0"
+      }
+    }
+  }
 }
